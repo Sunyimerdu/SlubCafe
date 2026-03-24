@@ -163,7 +163,7 @@ export default function App() {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="text-lg md:text-xl text-white/60 max-w-2xl mx-auto mb-10 font-light tracking-wide"
           >
-            Artisan coffee, curated merchandise, and a space designed for the modern minimalist.
+            FRESHLY BREWED, SIPPED FAST.
           </motion.p>
           <motion.div 
             initial={{ opacity: 0, y: 20 }}
@@ -200,7 +200,7 @@ export default function App() {
             <h2 className="text-4xl md:text-5xl font-bold tracking-tighter mb-8">THE SLUB STORY</h2>
             <div className="space-y-6 text-white/60 leading-relaxed font-light">
               <p>
-                Founded in 2024, SLUB was born from a simple desire: to strip away the noise and focus on the essence of coffee culture. We believe in the beauty of monochrome, the precision of a perfect brew, and the community that forms around it.
+                Founded in 2025, SLUB was born from a simple desire: to strip away the noise and focus on the essence of coffee culture. We believe in the beauty of monochrome, the precision of a perfect brew, and the community that forms around it.
               </p>
               <p>
                 Our space is more than just a cafe; it's a curated experience. Every bean is sourced with ethical integrity, every garment in our merchandise line is crafted for longevity, and every interaction is designed to be meaningful.
@@ -353,13 +353,13 @@ export default function App() {
             </div>
             <h2 className="text-4xl font-bold tracking-tighter mb-6">VISIT THE STORE</h2>
             <p className="text-xl text-white/60 font-light mb-8">
-              Jl. Senopati No. 45, Kebayoran Baru,<br />
-              Jakarta Selatan, 12110
+              Jl. Teladan IV No.No, RT.40RT.003/RW.002, Babakan,<br />
+              Kec. Tangerang, Kota Tangerang, Banten 15118
             </p>
             <div className="space-y-4">
               <div className="flex justify-between border-b border-white/10 pb-2">
                 <span className="text-white/40">Mon - Fri</span>
-                <span>08:00 - 22:00</span>
+                <span>16:00 - 23:00</span>
               </div>
               <div className="flex justify-between border-b border-white/10 pb-2">
                 <span className="text-white/40">Sat - Sun</span>
@@ -378,7 +378,7 @@ export default function App() {
           </div>
           <div className="h-[400px] bg-brand-grey/20 rounded-2xl overflow-hidden grayscale border border-white/10">
             <iframe 
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.273678385412!2d106.8058223!3d-6.2276061!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f14d30000001%3A0x1234567890abcdef!2sSenopati!5e0!3m2!1sen!2sid!4v1234567890123!5m2!1sen!2sid" 
+              src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwer43XqNkQ7HBTtUpnbMM2Y6svUWLWIK9ZUXOVomuav8REi6ur0OumkE6F3St9RNfiSMcsVgXe3e2jjFITtL5LCwvMzRBxYG9oVIxaxb75RZEnYC1SZsn_M7l-ZCAlxi2Pe1eag7FhOuuglE=s680-w680-h510-rw" 
               width="100%" 
               height="100%" 
               style={{ border: 0 }} 
@@ -421,7 +421,7 @@ export default function App() {
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-10">
           <div className="text-center md:text-left">
             <div className="text-3xl font-black tracking-tighter mb-4">SLUB</div>
-            <p className="text-white/30 text-sm font-light">© 2026 SLUB Coffee & Wear. All rights reserved.</p>
+            <p className="text-white/30 text-sm font-light">© 2025 SLUB Coffee & Wear. All rights reserved.</p>
           </div>
           
           <div className="flex flex-col items-center md:items-end gap-6">

@@ -60,13 +60,6 @@ export const MENU_ITEMS: MenuItem[] = [
   { id: 's5', name: 'The Crowd Platter', price: 26000, category: 'Snack\'s' },
   { id: 's6', name: 'Tahu Cabe Garam', price: 28000, category: 'Snack\'s' },
   
-  // Additional
-  { id: 'a1', name: 'Espresso Full Arabica', price: 10000, category: 'Additional' },
-  { id: 'a2', name: 'Espresso Houseblend', price: 8000, category: 'Additional' },
-  { id: 'a3', name: 'Cloud', price: 6000, category: 'Additional' }
-  { id: 'a4', name: 'Caramel Sauce', price: 8000, category: 'Additional' }
-  { id: 'a5', name: 'Palm Sugar', price: 6000, category: 'Additional' }
-  { id: 'a6', name: 'Ice Cream', price: 6000, category: 'Additional' }
 ];
 
 export const MERCHANDISE: Merchandise[] = [
